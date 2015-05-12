@@ -1,6 +1,6 @@
 Test
 
-```
+```C++
 int main(int argc, char **argv)
 {
   auto ProgramConfig = CreateProgramConfig().
