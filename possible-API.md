@@ -1,5 +1,6 @@
 Test
 
+```
 int main(int argc, char **argv)
 {
   auto ProgramConfig = CreateProgramConfig().
@@ -7,3 +8,4 @@ int main(int argc, char **argv)
                        CreateProgramConfig(fopen(file), CONFIG_SCHEMA).
                        CreateProgramConfig(argc, argv, CMDLINE_SCHEMA);
 }
+```
